@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio – EL HAJIRY MOHAMMED</title>
+    <meta name="description" content="Portfolio professionnel, compétences, expériences, formations et contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Aller en haut">
+          <span class="brand-title">EL HAJIRY MOHAMMED</span>
+          <span class="brand-subtitle">Technicien de maintenance</span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+          <ul id="menu" class="nav-list">
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#experience">Expériences</a></li>
+            <li><a href="#education">Formations</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li class="cv-item"><a id="cv-link" href="assets/CV.pdf" download>CV (PDF)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero-title">Technicien de maintenance</h1>
+          <p class="hero-subtitle">Maintenance Datacenter & déploiement FTTH. Interventions, supervision et prévention.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Me contacter</a>
+            <a class="btn btn-secondary" id="cv-btn" href="assets/CV.pdf" download>Télécharger mon CV</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>À propos</h2>
+          <div class="about-grid">
+            <p>
+              Technicien de maintenance spécialisé en Datacenter et réseaux FTTH. J’assure l’installation,
+              la supervision, le traitement des incidents et la maintenance préventive.
+            </p>
+            <p>
+              Interventions sur équipements serveurs, baies, racks et transmission. Suivi de tickets,
+              câblage, brassage et inspections régulières pour la fiabilité du service.
+            </p>
+            <p class="note">Ce portfolio reprend les informations de mon CV.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Compétences techniques</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>Maintenance Datacenter</h3>
+              <ul>
+                <li>Installation et inspections des équipements (serveurs, baies, racks)</li>
+                <li>Analyse des alertes, traitement des incidents</li>
+                <li>Brassage, câblage, supervision</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Réseaux & FTTH</h3>
+              <ul>
+                <li>Raccordement FTTH (verticalité / aérien)</li>
+                <li>Maintenance préventive niveau 0</li>
+                <li>Outils de test : OTDR, power meter, light source</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Procédures & Sécurité</h3>
+              <ul>
+                <li>Accompagnement des prestataires</li>
+                <li>Suivi des tickets via plateforme</li>
+                <li>Prévention et respect des normes</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Outils & Logiciels</h3>
+              <ul>
+                <li>Microsoft Office</li>
+                <li>ServiceNow</li>
+                <li>Réflectométrie</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Langues</h3>
+              <ul>
+                <li>Français</li>
+                <li>Anglais</li>
+                <li>Arabe</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Qualités</h3>
+              <ul>
+                <li>Esprit d’équipe, collaboration</li>
+                <li>Gestion du temps et organisation</li>
+                <li>Rigueur et fiabilité</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <h2>Expériences professionnelles</h2>
+          <div class="timeline">
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Technicien de maintenance — Datacenter INWI (SAMSIC)</h3>
+                <span class="timeline-date">Depuis juillet 2024 | Casablanca</span>
+              </div>
+              <ul>
+                <li>Installation de nouveaux équipements (serveurs, switches, baies de stockage)</li>
+                <li>Réception et analyse des alertes système</li>
+                <li>Traitement des incidents et inspections régulières</li>
+                <li>Suivi des tickets d’incidents sur ServiceNow</li>
+                <li>Câblage et brassage des serveurs et équipements réseau</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Technicien de maintenance — CEC Maroc (Projet INWI)</h3>
+                <span class="timeline-date">Juin 2023 – Mai 2024 | Maroc</span>
+              </div>
+              <ul>
+                <li>Raccordement FTTH (verticalité / aérien)</li>
+                <li>Maintenance préventive de niveau 0</li>
+                <li>Utilisation OTDR, power meter, light source</li>
+                <li>Installation d’équipements radio Huawei et transmission (Nera, ZTE, INWI)</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-header">
+                <h3>Technicien — CONSORF (Orange FTTH)</h3>
+                <span class="timeline-date">Avril 2022 – Mai 2023 | Maroc</span>
+              </div>
+              <ul>
+                <li>Raccordement clients FTTH pour le compte d’Orange</li>
+              </ul>
+            </article>
+          </div>
+          <p class="note">Extraits résumés. Les détails complets figurent dans le CV PDF.</p>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container">
+          <h2>Formations</h2>
+          <ul class="education-list">
+            <li>
+              <strong>Licence fondamentale en science de la matière physique</strong> — 2019–2020
+              <span>Faculté des sciences Ben M’sik Casablanca</span>
+            </li>
+            <li>
+              <strong>Diplôme technicien spécialisé en gestion des entreprises</strong> — 2017–2020
+              <span>ISTA Mohammedia</span>
+            </li>
+            <li>
+              <strong>DEUG Science Maths Physique</strong> — 2018–2019
+              <span>Faculté des sciences Ben M’sik Casablanca</span>
+            </li>
+            <li>
+              <strong>Baccalauréat Science Physique</strong> — 2013–2014
+            </li>
+          </ul>
+          <p class="note">Liste adaptée depuis le CV.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <a class="btn btn-primary" href="mailto:elhajiry.mohammed@gmail.com" aria-label="Envoyer un email">elhajiry.mohammed@gmail.com</a>
+            <a class="btn" href="tel:+212706830880">+212 706 830 880</a>
+            <span class="btn" style="pointer-events:none">124 Bloc R Bab Essalam, Mohammedia (Maroc)</span>
+          </div>
+          <p class="note">Ajoutez vos liens LinkedIn et autres si souhaité.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> EL HAJIRY MOHAMMED — Tous droits réservés.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
